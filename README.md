@@ -1,2 +1,80 @@
-# olympic-urban-heat-la28
-This repository is the Final Project assignment for EDS220 (Fall 2026), which examines the urban heat island effect around Los Angeles 2028 Olympic facilities.
+# Examining the Urban Heat Island Effect Around Los Angeles 2028 Olympic Facilities.
+
+
+<p align ="center">
+<img src="images/olympics.png" width="75%">
+</p>
+
+<p align ="center">
+<a href ="https://www.self.com/story/what-we-know-2028-olympics-los-angeles">LA Games</a>
+</p>
+
+
+
+## Purpose of this Repository 
+
+Los Angeles will host the 2028 Summer Olympic and Paralympic Games (LA28) in July and August, during peak summer heat. Many events will take place in existing stadiums, arenas and parks spread across the Los Angeles area, and heat is a major concern for athletes, workers and spectators. LA28 has pledged to include shade planning and heat mitigation in its preparations for the Games, and regional efforts such as ShadeLA aim to add shade around Olympic venues and in the city’s most heat-vulnerable neighborhoods [1].
+
+In this task, you will do an analysis using Landsat surface temperature data: on a clear summer day, which LA28 facilities sit in areas hotter or cooler than the Los Angeles urban area as a whole, and by how much? You will answer this question in relative terms: how many degrees above or below the urban area’s average each facility is, on the same date.
+
+
+
+## File Structure 
+
+```
+Tree
+```
+
+
+
+## Repository Contents
+
+The `data` folder contains the data used for this analysis.
+
+The `images` folder contains images that were used for the README and results section.
+
+
+
+## Results 
+
+Image will go here
+
+
+
+## Data Information/Access
+
+This analysis includes three datasets:
+
+1. **Landsat Collection 2 Level-2 surface temperature**: Access the `landsat-c2-l2` collection from the [Microsoft Planetary Computer STAC catalog](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) [2]. You will use the surface temperature asset (lwir11). Pixels are 30 m, resampled from the thermal sensor’s native 100 m resolution.
+
+2. **Los Angeles urban area**: The [urban area polygons from the Census Bureau’s 2026 TIGER/Line shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html#form-dropdown-790442341) [3]. The Census defines urban areas as densely developed territory, so the average temperature over this polygon represents the city people live in, without the mountains, desert or ocean that a county or city boundary would include. This is the reference area you will compare each facility to. The name for the LA area is Los Angeles–Long Beach–Anaheim, CA.
+
+3. **LA28 facilities**: A `.csv` file with the 19 permanent LA28 competition facilities in the Los Angeles area, with their approximate coordinates. The list comes from the official LA28 venue list [4], cross-referenced with the venue statuses on Wikipedia [5]. It includes stadiums and arenas and other permanent sites. It leaves out:
+
+    - temporary venues (e.g. Venice Beach, Sepulveda Basin), since Landsat can only see what is built today;
+    - water venues (e.g. the Port of Los Angeles, Long Beach Marine Stadium), since over water Landsat measures the water surface;
+    - venues outside the Los Angeles area (e.g. Trestles, Oklahoma City, and the football stadiums in other cities).
+
+All 19 facilities are inside the Los Angeles urban area. The CSV file `la28-facilities.csv` is in the course data directory but you must be a student of the course to access it. A copy can be found [here](https://drive.google.com/file/d/1XnC_8b18degmqpTXWZU0W1ESLpOcUL-6/view?usp=sharing)
+
+
+
+## Authors and Contributors
+
+Author: [Ethan Mathews](https://github.com/ethan-mathews24)
+
+Contributor: [Carmen Galaz García](https://github.com/carmengg)
+
+
+
+## References
+[1] UCLA Luskin Center for Innovation, “UCLA teams up with USC and civic partners to cool the los angeles region.” UCLA Newsroom, July 16, 2025. Available: https://newsroom.ucla.edu/releases/ucla-usc-civic-partners-shade-los-angeles
+
+[2] U.S. Geological Survey, “Landsat Collection 2 Level-2,” Microsoft Planetary Computer. 2026. doi: 10.5066/P9OGBGM6. Available: https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2. [Accessed: Nov. 24, 2026]
+
+[3] U.S. Census Bureau, “TIGER/Line Shapefiles: 2020 Census Urban Areas (2026).” U.S. Census Bureau, 2026. Available: https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html. [Accessed: Nov. 24, 2026]
+
+[4] LA28, “Venues,” LA28. 2026. Available: https://la28.org/en/games-plan/venues.html. [Accessed: Nov. 24, 2026]
+
+[5] Wikipedia contributors, “Venues of the 2028 Summer Olympics and Paralympics,” Wikipedia. 2026. Available: https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics. [Accessed: Nov. 24, 2026]
+
