@@ -22,7 +22,17 @@ In this task, you will do an analysis using Landsat surface temperature data: on
 ## File Structure 
 
 ```
-Tree
+olympic-urban-heat-la28
+|
+├── data
+│   ├── la28-facilities.csv
+│   └── tl_2026_us_uac20
+├── images
+|   ├── final.png
+│   └── olympics.png
+├── LICENSE
+├── README.md
+└── urban-heat.ipynb
 ```
 
 
@@ -37,7 +47,7 @@ The `images` folder contains images that were used for the README and results se
 
 ## Results 
 
-![]()
+![](images/final.png)
 
 
 
