@@ -13,9 +13,9 @@
 
 ## Purpose of this Repository 
 
-Los Angeles will host the 2028 Summer Olympic and Paralympic Games (LA28) in July and August, during peak summer heat. Many events will take place in existing stadiums, arenas and parks spread across the Los Angeles area, and heat is a major concern for athletes, workers and spectators. LA28 has pledged to include shade planning and heat mitigation in its preparations for the Games, and regional efforts such as ShadeLA aim to add shade around Olympic venues and in the city’s most heat-vulnerable neighborhoods (UCLA Newsroom, 2025).
+The 2028 Summer Olympic and Paralympic Games (LA28) will take place in Los Angeles in July and August, when heat is a real risk for athletes, staff and spectators. LA28 and regional programs like ShadeLA are planning shade and cooling measures around venues (UCLA Newsroom, 2025), but which venues need them most?
 
-In this task, you will do an analysis using Landsat surface temperature data: on a clear summer day, which LA28 facilities sit in areas hotter or cooler than the Los Angeles urban area as a whole, and by how much? You will answer this question in relative terms: how many degrees above or below the urban area’s average each facility is, on the same date.
+This repository uses Landsat surface temperature data from August 21, 2026 to compare the 19 permanent LA28 facilities against the Los Angeles urban area. For each facility, I calculated the average surface temperature within 500 m and how many degrees it differs from the urban area's average on the same day. The results range from about 10 degrees Celsius cooler (Riviera Country Club) to 3.5 degrees Celsius hotter (Fairplex) than the urban average.
 
 
 
@@ -39,9 +39,9 @@ olympic-urban-heat-la28
 
 ## Repository Contents
 
-The `data` folder contains the data used for this analysis.
-
 The `images` folder contains images that were used for the README and results section.
+
+**Note:** The data folder is not included in the repository and will need to be accessed by following the steps below.
 
 
 
@@ -77,6 +77,8 @@ Contributor: [Carmen Galaz García](https://github.com/carmengg)
 
 
 ## References 
+
+Galaz García, C. (2025). EDS 220: Working with Environmental Datasets [Course website]. **Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara.** https://meds-eds-220.github.io/MEDS-eds-220-course/
 
 UCLA Luskin Center for Innovation. (July 16, 2025) UCLA teams up with USC and civic partners to cool the los angeles region. **UCLA Newsroom.** https://newsroom.ucla.edu/releases/ucla-usc-civic-partners-shade-los-angeles
 
