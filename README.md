@@ -80,7 +80,7 @@ Contributor: [Carmen Galaz García](https://github.com/carmengg)
 
 Galaz García, C. (2025). EDS 220: Working with Environmental Datasets [Course website]. **Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara.** https://meds-eds-220.github.io/MEDS-eds-220-course/
 
-UCLA Luskin Center for Innovation. (July 16, 2025) UCLA teams up with USC and civic partners to cool the los angeles region. **UCLA Newsroom.** https://newsroom.ucla.edu/releases/ucla-usc-civic-partners-shade-los-angeles
+UCLA Luskin Center for Innovation. (2025, July 16) UCLA teams up with USC and civic partners to cool the los angeles region. **UCLA Newsroom.** https://newsroom.ucla.edu/releases/ucla-usc-civic-partners-shade-los-angeles
 
 U.S. Geological Survey. (2026). Landsat Collection 2 Level-2. **Microsoft Planetary Computer.** https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2. [Accessed: Nov. 24, 2026]
 
